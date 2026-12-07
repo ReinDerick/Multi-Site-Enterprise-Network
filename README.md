@@ -119,7 +119,6 @@ All documented validation tasks were successfully completed.
 - `Network-Topology/` – Final network topology diagram.
 - `Documentation/` – Network design, addressing, routing, services, security, and testing documentation.
 - `Configurations/` – Router and switch configurations.
-- `Evidence/` – Screenshots and verification results.
 
 ## Disclaimer
 
