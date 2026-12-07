@@ -59,7 +59,7 @@ Router2 is connected to the ISP router.
 
 The final Cisco Packet Tracer topology diagram is available in:
 
-`Network-Topology/Final-Network-Topology.png`
+`Multi-Site-Enterprise-Network Topology.png`
 
 ## Packet Tracer Project
 
