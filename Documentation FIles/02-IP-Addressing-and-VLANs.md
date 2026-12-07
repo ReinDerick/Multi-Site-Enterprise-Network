@@ -1,0 +1,88 @@
+# 02 – IP Addressing and VLAN Documentation
+
+## Overview
+
+This document contains the IP addressing plan, VLAN assignments, router gateway addresses, WAN links, and network device connections used in the enterprise network.
+
+## VLAN and Gateway Assignments
+
+| VLAN | Department / Network | Network Address | Default Gateway |
+|---|---|---|---|
+| 10 | HR | 192.168.10.0/24 | 192.168.10.1 |
+| 20 | IT | 192.168.20.0/24 | 192.168.20.1 |
+| 30 | Finance | 192.168.30.0/24 | 192.168.30.1 |
+| 40 | Management | 192.168.40.0/24 | 192.168.40.1 |
+| 50 | Sales | 192.168.50.0/24 | 192.168.50.1 |
+| 60 | Operations | 192.168.60.0/24 | 192.168.60.1 |
+| 100 | Printer | 192.168.100.0/24 | 192.168.100.1 |
+| 200 | Server Network | 192.168.200.0/24 | 192.168.200.1 |
+
+Subnet mask for all listed LAN networks: `255.255.255.0`
+
+## Router WAN Addressing
+
+| Router | Interface | IP Address | Subnet Mask |
+|---|---|---|---|
+| Router0 | Serial0/1/0 | 172.16.10.1 | 255.255.255.252 |
+| Router6 | Serial0/1/0 | 172.16.10.2 | 255.255.255.252 |
+| Router6 | Serial0/1/1 | 172.16.10.5 | 255.255.255.252 |
+| Router1 | Serial0/1/0 | 172.16.10.6 | 255.255.255.252 |
+| Router1 | Serial0/1/1 | 172.16.10.9 | 255.255.255.252 |
+| Router2 | Serial0/1/0 | 172.16.10.10 | 255.255.255.252 |
+
+## ISP Addressing
+
+| Device | Interface | IP Address | Subnet Mask |
+|---|---|---|---|
+| Router2 | G0/0/1 | 203.0.113.2 | 255.255.255.252 |
+| Router4 | G0/0/0 | 203.0.113.1 | 255.255.255.252 |
+| Router4 | G0/0/1 | 198.51.100.1 | 255.255.255.0 |
+| Public Web Server | NIC | 198.51.100.10 | 255.255.255.0 |
+
+Public Web Server default gateway: `198.51.100.1`
+
+## Server Addressing
+
+| Server | IP Address | Default Gateway |
+|---|---|---|
+| DNS/DHCP Server | 192.168.200.10 | 192.168.200.1 |
+| Internal Web Server | 192.168.200.20 | 192.168.200.1 |
+| Internal FTP Server | 192.168.200.30 | 192.168.200.1 |
+
+## Printer Addressing
+
+| Device | IP Address | Default Gateway |
+|---|---|---|
+| Shared Printer | 192.168.100.10 | 192.168.100.1 |
+
+## Router-to-Switch Connections
+
+| Router | Router Interface | Switch | Switch Port | Network |
+|---|---|---|---|---|
+| Router0 | G0/0/0 | Switch0 | Fa0/1 | HR |
+| Router0 | G0/0/1 | Switch1 | Fa1/1 | IT |
+| Router6 | G0/0/0 | Switch2 | Fa2/1 | Finance |
+| Router6 | G0/0/1 | Switch3 | Fa3/1 | Management |
+| Router1 | G0/0/0 | Switch4 | Fa0/1 | Sales |
+| Router1 | G0/0/1 | Switch5 | Fa1/1 | Operations / Printer |
+| Router2 | G0/0/0 | Switch6 | Fa0/1 | Server Network |
+
+## DHCP Address Allocation
+
+DHCP was configured to dynamically assign addresses to the six client department networks.
+
+The DHCP pools use:
+
+- Subnet mask: 255.255.255.0
+- Starting IP address: .100
+- DNS server: 192.168.200.10
+- Maximum users: 50
+
+The Printer and Server VLANs use their documented static IP assignments.
+
+## Notes
+
+- All internal department gateways use the .1 address of their respective subnets.
+- WAN serial links use /30 addressing.
+- VLAN 999 is reserved as the unused-port parking VLAN.
+- The ISP addresses use documentation-only TEST-NET ranges for simulation.
