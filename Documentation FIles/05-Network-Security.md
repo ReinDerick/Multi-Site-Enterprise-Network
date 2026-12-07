@@ -14,6 +14,7 @@ Router access security was configured on:
 - Router6
 - Router1
 - Router2
+- Router4
 
 Security configurations include:
 
