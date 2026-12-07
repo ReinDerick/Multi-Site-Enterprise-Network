@@ -103,7 +103,7 @@ All documented validation tasks were successfully completed.
 ## Repository Contents
 
 - `Packet-Tracer-Multi-Site Enterprise Network Deployment.pkt` – Cisco Packet Tracer project file.
-- `Multi-Site-Enterprise-Network Topology` – Final network topology diagram.
+- `Multi-Site-Enterprise-Network Topology.png` – Final network topology diagram.
 - `Documentation Files` – Network design, addressing, routing, services, security, and testing documentation.
 
 ## Disclaimer
