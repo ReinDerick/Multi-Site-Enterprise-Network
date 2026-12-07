@@ -65,10 +65,10 @@ An additional ISP router (Router4) provides simulated Internet connectivity.
 
 The project includes centralized network services:
 
-- DHCP Server: 192.168.200.10
-- Internal Web Server: 192.168.200.20
-- Internal FTP Server: 192.168.200.30
-- Public Web Server: 198.51.100.10
+- DHCP Server
+- Internal Web Server
+- Internal FTP Server
+- Public Web Server
 
 DNS records were configured for internal and public domain name resolution.
 
