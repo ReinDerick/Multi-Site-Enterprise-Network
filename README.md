@@ -47,12 +47,6 @@ The network consists of:
 | 7 | Troubleshooting and Validation | Completed |
 | 8 | Professional Documentation | Completed |
 
-## Repository Contents
-- `Packet-Tracer/` – Network simulation file
-- `Network-Topology/` – Final network topology
-- `Documentation/` – Project documentation
-- `Configurations/` – Router and switch configurations
-- `Evidence/` – Screenshots and validation results
 
 ## Project Validation
 The network was tested for:
@@ -69,6 +63,3 @@ All planned validation tests were successfully completed.
 
 ## Disclaimer
 This project was developed in a simulated environment using Cisco Packet Tracer. The ISP and public IP addresses use documentation-only TEST-NET address ranges.
-
-## Author
-Network Engineering Portfolio Project
