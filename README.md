@@ -48,19 +48,6 @@ The routers are interconnected using serial WAN links and OSPF for dynamic routi
 
 An additional ISP router (Router4) provides simulated Internet connectivity.
 
-### VLAN Segmentation
-
-| VLAN | Department / Network | Subnet |
-|---|---|---|
-| 10 | HR | 192.168.10.0/24 |
-| 20 | IT | 192.168.20.0/24 |
-| 30 | Finance | 192.168.30.0/24 |
-| 40 | Management | 192.168.40.0/24 |
-| 50 | Sales | 192.168.50.0/24 |
-| 60 | Operations | 192.168.60.0/24 |
-| 100 | Printer | 192.168.100.0/24 |
-| 200 | Server Network | 192.168.200.0/24 |
-
 ## Project Implementation Phases
 
 | Phase | Description | Status |
