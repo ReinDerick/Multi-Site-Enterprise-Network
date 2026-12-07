@@ -102,10 +102,9 @@ All documented validation tasks were successfully completed.
 
 ## Repository Contents
 
-- `Packet-Tracer/` – Cisco Packet Tracer project file.
-- `Network-Topology/` – Final network topology diagram.
-- `Documentation/` – Network design, addressing, routing, services, security, and testing documentation.
-- `Configurations/` – Router and switch configurations.
+- `Packet-Tracer-Multi-Site Enterprise Network Deployment.pkt` – Cisco Packet Tracer project file.
+- `Multi-Site-Enterprise-Network Topology` – Final network topology diagram.
+- `Documentation Files` – Network design, addressing, routing, services, security, and testing documentation.
 
 ## Disclaimer
 
