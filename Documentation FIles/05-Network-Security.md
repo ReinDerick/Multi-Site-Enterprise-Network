@@ -85,7 +85,7 @@ SSH version 2 was configured to provide secure remote management.
 
 Telnet access was disabled on the routers.
 
-SSH connectivity was successfully tested on all four internal routers.
+SSH connectivity was successfully tested on all five internal routers.
 
 Telnet access was tested and blocked.
 
